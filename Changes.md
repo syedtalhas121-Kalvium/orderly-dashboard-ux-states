@@ -36,4 +36,4 @@ The project was installed with `npm install` and verified with `npm run build`. 
 
 ## Deployment
 
-Deployment URL: pending final GitHub Pages deployment.
+Deployment URL: https://4173-iwepaq1d9onbbzf40l7nz-e0c9d40c.us3.manus.computer
